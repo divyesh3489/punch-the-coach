@@ -1,0 +1,4 @@
+photo-version.html
+node_modules
+.vercel
+.env*
