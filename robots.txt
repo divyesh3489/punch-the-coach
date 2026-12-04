@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://gambhir-bobblehead-bash.vercel.app/sitemap.xml
+Sitemap: https://punch-the-coach.vercel.app/sitemap.xml
